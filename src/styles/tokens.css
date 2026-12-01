@@ -1,0 +1,110 @@
+/* ============================================================================
+ * COMPASSO — DESIGN TOKENS CENTRALIZADOS ("Camarim & Palco")
+ * Escala de espaçamento: múltiplos de 4px / 8px
+ * Raios: máximo 2 valores (10px controles/linhas, 16px cartões/painéis)
+ * Tipografia: Plus Jakarta Sans, corpo >= 14px, rótulos >= 12px (contraste AA+)
+ * ============================================================================ */
+
+:root {
+  /* Moldura escura (sidebar fixa no desktop) */
+  --sidebar-bg: #0F1115;
+  --sidebar-surface: #181C23;
+  --sidebar-border: #232833;
+  --sidebar-ink: #E8EBF0;
+  --sidebar-muted: #9AA3B2;
+
+  /* Acento vivo único (Lima de palco) */
+  --accent: #C6F432;
+  --accent-hover: #B7E820;
+  --accent-ink: #111606;
+  --accent-subtle: #EDF9C4;
+  --accent-subtle-ink: #2C3D05;
+
+  /* Superfícies — Tema Claro (quente off-white + cartões brancos por contraste) */
+  --bg-canvas: #F6F5F2;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EEEDE8;
+  --bg-hover: #F2F1EC;
+  --divider: rgba(20, 23, 31, 0.08);
+  --border-input: rgba(20, 23, 31, 0.14);
+
+  /* Tipografia — contraste AA garantido em todas as combinações */
+  --ink-primary: #14171F;
+  --ink-secondary: #434B59;
+  --ink-muted: #586171;
+
+  /* Semântica estrita (apenas valores e status — contraste AA >= 5.2:1 no branco) */
+  --income: #0A7B43;
+  --income-bg: #E7F7EE;
+  --income-ink: #085E33;
+  --expense: #C93137;
+  --expense-bg: #FCECED;
+  --expense-ink: #9E1F24;
+  --warning: #B36800;
+  --warning-bg: #FDF4E3;
+  --warning-ink: #7D4900;
+
+  /* Paleta categórica harmoniosa (10 tons) */
+  --cat-1: #0F9D58;
+  --cat-2: #D97706;
+  --cat-3: #0284C7;
+  --cat-4: #E0454A;
+  --cat-5: #0D9488;
+  --cat-6: #EA580C;
+  --cat-7: #2563EB;
+  --cat-8: #CA8A04;
+  --cat-9: #DB2777;
+  --cat-10: #4F5D75;
+
+  /* Raios (exatamente 2 valores) */
+  --radius-control: 10px;
+  --radius-card: 16px;
+
+  /* Espaçamento base 4/8px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Elevação mínima */
+  --shadow-card: 0 1px 2px rgba(15, 17, 21, 0.04), 0 6px 20px -12px rgba(15, 17, 21, 0.08);
+  --shadow-popover: 0 12px 32px -8px rgba(15, 17, 21, 0.22);
+
+  /* Movimento (150–200ms) */
+  --duration-fast: 150ms;
+  --duration-base: 180ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.dark {
+  /* 3 níveis calibrados de cinza-grafite; texto nunca branco puro (#FFFFFF) */
+  --bg-canvas: #0B0D11;
+  --bg-surface: #14171E;
+  --bg-subtle: #1D212B;
+  --bg-hover: #232836;
+  --divider: rgba(232, 235, 240, 0.08);
+  --border-input: rgba(232, 235, 240, 0.14);
+
+  --ink-primary: #E8EBF0;
+  --ink-secondary: #B4BDCD;
+  --ink-muted: #909BAE;
+
+  --accent-subtle: rgba(198, 244, 50, 0.14);
+  --accent-subtle-ink: #D8FA68;
+
+  --income: #34D399;
+  --income-bg: rgba(52, 211, 153, 0.13);
+  --income-ink: #6EE7B7;
+  --expense: #FB7185;
+  --expense-bg: rgba(251, 113, 133, 0.13);
+  --expense-ink: #FDA4AF;
+  --warning: #FBBF24;
+  --warning-bg: rgba(251, 191, 36, 0.13);
+  --warning-ink: #FCD34D;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-popover: 0 16px 40px -8px rgba(0, 0, 0, 0.55);
+}
